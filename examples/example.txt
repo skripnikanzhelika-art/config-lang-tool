@@ -1,0 +1,6 @@
+<!-- Конфигурация сервера -->
+host = @"localhost"
+port = 8080
+timeout = 30
+allowed_ports = '( 80 443 8080 )
+#{port}
